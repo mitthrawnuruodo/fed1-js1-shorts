@@ -67,6 +67,7 @@ Each extra lesson covers the same ground as one or two of the regular Moodle les
 | [Claims, checked before running](Module-7/typescript-in-the-playground.md) | Lessons 7.1 to 7.4 | Types, inference, interfaces and typed functions in the TypeScript Playground, with nothing to install. |
 | [Two jobs, two tools](Module-7/typescript-with-vite.md) | The setup in lesson 7.1 | The terminal and a Vite project one step at a time, and why a type error does not stop your page from running. |
 | [Check it, and TypeScript believes you](Module-7/checking-what-typescript-cannot-see.md) | Lesson 7.5 | Type guards and generics, in a small page that fetches dog photos. |
+| [Only what is on the packing list](Module-7/multi-page-vite-netlify.md) | After lesson 7.5 | A Vite site with several pages, why the build can quietly leave pages out, and putting the site online with Netlify. |
 
 > [!NOTE]
 > The course was reorganised in autumn 2026, and some of these lessons moved to a different module. If you have an old link, the page it points to tells you where the lesson lives now.
