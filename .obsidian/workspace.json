@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Module-7/checking-what-typescript-cannot-see.md",
+                "file": "README.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "checking-what-typescript-cannot-see"
+              "title": "README"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Module-7/checking-what-typescript-cannot-see.md",
+                "file": "README.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Module-7/checking-what-typescript-cannot-see.md",
+                "file": "README.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Module-7/checking-what-typescript-cannot-see.md",
+                "file": "README.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -190,10 +190,10 @@
   },
   "active": "178902c67aaf0226",
   "lastOpenFiles": [
+    "Module-7/checking-what-typescript-cannot-see.md",
     "Module-7/one-belt-four-stations.md",
     "Module-7/the-question-is-the-url.md",
     "Module-7/typescript-in-the-playground.md",
-    "Module-7/typescript-with-vite.md",
-    "Module-7/checking-what-typescript-cannot-see.md"
+    "Module-7/typescript-with-vite.md"
   ]
 }
