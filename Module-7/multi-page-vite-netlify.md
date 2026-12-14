@@ -685,3 +685,5 @@ The development server and the build are two different things. The server finds 
 `dist` stays out of Git, since Netlify makes its own copy every time you push to `main`, using `npm run build` and `dist` as its two settings.
 
 The same steps work for any Vite project with more than one page: put each page in its own folder as an `index.html`, link with paths that start and end with `/`, put every page on the list, check the build on your own computer before you push, and let Netlify do the rest.
+
+You will come back to this in JavaScript 2, with GitHub Pages and Vercel as well as Netlify, and with how to handle API keys when a site goes online. If you are curious, you can take a peek already: [It works on my machine](https://github.com/mitthrawnuruodo/fed2-js2-shorts/blob/main/Module-2/it-works-on-my-machine.md).
