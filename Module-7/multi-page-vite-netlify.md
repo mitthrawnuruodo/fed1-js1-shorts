@@ -552,7 +552,7 @@ Go back to Netlify and watch a new deploy start by itself. When it is done, relo
 
 ### A word on the free plan
 
-At the time of writing (December 2026), Netlify's free plan for new accounts gives you 300 credits a month, and every successful deploy to your live site uses 15 of them. That is about 20 updates a month, if nothing else uses your credits. A deploy that fails costs nothing. If you run out, Netlify pauses all the sites in your account until the next month starts. (Accounts made before September 2025 are on an older plan with different limits.)
+At the time of writing (December 2026), Netlify's free plan for new accounts gives you 300 credits a month, and every successful deploy to your live site uses 15 of them. That is about 20 updates a month, if nothing else uses your credits. A deploy that fails costs nothing. If you run out, Netlify pauses all the sites in your account, and you cannot deploy anything either, until your next monthly period starts (counted from the day you made your account). On the free plan, you cannot buy more credits to get out of it early. (Accounts made before September 2025 are on an older plan with different limits.)
 
 That gives you two good habits. Run `npm run build` (and maybe `npm run preview`) on your own computer before you push, so you find the mistakes there and not on Netlify. And collect several small changes into one push, instead of pushing after every line.
 
